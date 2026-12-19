@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Student grade information page.">
+<meta name="robots" content="noindex, nofollow">
+<title>Final Grades | Student Portal</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;font-family:Arial,Helvetica,sans-serif;background:#f4f6f8;color:#263747;font-size:16px;line-height:1.5}
+header{flex-shrink:0;background:#123b60;color:white;padding:24px 20px}
+.header-content,main,footer{max-width:900px;margin:auto}
+.school{font-size:22px;font-weight:bold;line-height:1.3}
+.sub{font-size:14px;margin-top:7px}
+main{width:100%;flex:1;margin:0 auto;padding:32px 20px 28px}
+.breadcrumb{font-size:13px;color:#657383}
+h1{font-size:26px;line-height:1.2;margin:18px 0 24px}
+label{display:block;font-weight:bold;font-size:14px;margin-bottom:8px}
+select{font:inherit;color:#263747;width:100%;padding:12px 38px 12px 12px;border:1px solid #a8b5c2;border-radius:4px;background-color:white;appearance:none;background-image:linear-gradient(45deg,transparent 50%,#526171 50%),linear-gradient(135deg,#526171 50%,transparent 50%);background-position:calc(100% - 21px) 50%,calc(100% - 16px) 50%;background-size:5px 5px;background-repeat:no-repeat}
+select:focus-visible{outline:3px solid #337ab7;outline-offset:2px}
+.grade-card{margin-top:20px;background:white;border:1px solid #d5dde5;border-radius:5px;padding:24px;min-height:clamp(175px,26vh,260px)}
+h2{font-size:17px;margin:0;font-weight:700}
+p{margin:12px 0 0;font-size:16px;line-height:1.6}
+.gpa-summary{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;margin:20px 0 0;background:#d5dde5;border:1px solid #d5dde5;border-radius:5px;overflow:hidden}.gpa-summary div{background:white;padding:20px 24px}.gpa-summary dt{font-weight:bold;font-size:15px}.gpa-summary dd{font-size:22px;margin:8px 0 0;font-weight:600}
+.disclaimer{margin-top:12px;font-size:14px;color:#657383}
+footer{position:sticky;bottom:0;z-index:1;width:100%;max-width:none;margin:0 auto;text-align:center;padding:14px 20px;padding-bottom:calc(14px + env(safe-area-inset-bottom));border-top:1px solid #d5dde5;background:#f4f6f8;color:#263747;font-size:15px;font-weight:700}
+</style>
+</head>
+<body>
+<header>
+  <div class="header-content">
+    <div class="school">Craven Community College</div>
+    <div class="sub">Student Self-Service</div>
+  </div>
+</header>
+<main>
+  <div class="breadcrumb">Academics / Grades</div>
+  <h1>Final Grades</h1>
+  <label for="term">Academic Term</label>
+  <select id="term">
+    <option>Fall 2026</option>
+  </select>
+  <section class="grade-card" aria-labelledby="grade-heading">
+    <h2 id="grade-heading">Grade Information</h2>
+    <p>PY-251: B</p>
+    <p class="disclaimer">Transcript will be available to send on 12/20.</p>
+  </section>
+  <dl class="gpa-summary" aria-label="GPA summary">
+    <div>
+      <dt>Current GPA</dt>
+      <dd>3.0</dd>
+    </div>
+    <div>
+      <dt>Term GPA</dt>
+      <dd>3.0</dd>
+    </div>
+  </dl>
+</main>
+<footer>Craven Community College</footer>
+</body>
+</html>
